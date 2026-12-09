@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "verses": [
+    {
+      "topic": "Finish Strong",
+      "ref": "John 13:1",
+      "text": "Now before the Feast of the Passover, Jesus knowing that His hour had come that He would depart out of this world to the Father, having loved His own who were in the world, He loved them to the end.",
+      "id": "john-13-1"
+    },
+    {
+      "topic": "Forgiveness",
+      "ref": "Psalm 130:3-4",
+      "text": "If you, O Lord, kept a record of sins, O Lord, who could stand? But with You there is forgiveness; therefore you are feared.",
+      "id": "psalm-130-3-4"
+    },
+    {
+      "topic": "Forgiveness",
+      "ref": "Proverbs 17:9",
+      "text": "He who covers a transgression seeks love, But he who repeats a matter separates intimate friends.",
+      "id": "proverbs-17-9"
+    },
+    {
+      "topic": "Forgiveness",
+      "ref": "Isaiah 1:18",
+      "text": "18 Come now, and let us reason together, Says the Lord, Though your sins are as scarlet, They will be as white as snow; Though they are red like crimson, They will be like wool.",
+      "id": "isaiah-1-18"
+    },
+    {
+      "topic": "Forgiveness",
+      "ref": "Isaiah 43:25",
+      "text": "25 I, even I, am the one who wipes out your transgressions for My own sake, And I will not remember your sins.",
+      "id": "isaiah-43-25"
+    },
+    {
+      "topic": "Forgiveness",
+      "ref": "1 John 1:7-9",
+      "text": "7 but if we walk in the Light as He Himself is in the Light, we have fellowship with one another, and the blood of Jesus His Son cleanses us from all sin. 8 If we say that we have no sin, we are deceiving ourselves and the truth is not in us. 9 If we confess our sins, He is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness.",
+      "id": "1-john-1-7-9"
+    },
+    {
+      "topic": "Freedom in Christ",
+      "ref": "Romans 6:5-7",
+      "text": "5 For in view of the fact that we are those who have become permanently united with Him with respect to the likeness of His death, certainly also we shall be those who as a logical result have become permanently united with Him with respect to the likeness of His resurrection, 6 knowing this experientially, that our old [unregenerate] self was crucified once for all with Him in order that the physical body [heretofore] dominated by the sinful nature might be rendered inoperative [in that respect], with the result that no longer are we rendering a slave's habitual obedience to the sinful nature, 7 for the one who died once for all stands in the position of a permanent relationship of freedom from the sinful nature.",
+      "id": "romans-6-5-7"
+    },
+    {
+      "topic": "Freedom in Christ",
+      "ref": "Romans 8:1-2",
+      "text": "1 Therefore there is now no condemnation for those who are in Christ Jesus. 2 For the law of the Spirit of life in Christ Jesus has set you free from the law of sin and of death.",
+      "id": "romans-8-1-2"
+    },
+    {
+      "topic": "Freedom in Christ",
+      "ref": "2 Corinthians 3:17",
+      "text": "Now the Lord is the Spirit, and where the Spirit of the Lord is, there is liberty.",
+      "id": "2-corinthians-3-17"
+    },
+    {
+      "topic": "Freedom in Christ",
+      "ref": "Galatians 5:1",
+      "text": "It was for freedom that Christ set us free; therefore keep standing firm and do not be subject again to a yoke of slavery.",
+      "id": "galatians-5-1"
+    },
+    {
+      "topic": "Freedom in Christ",
+      "ref": "Galatians 5:13",
+      "text": "For you were called to freedom, brethren; only do not turn your freedom into an opportunity for the flesh, but through love serve one another.",
+      "id": "galatians-5-13"
+    },
+    {
+      "topic": "Friendship",
+      "ref": "Proverbs 27:17",
+      "text": "Iron sharpens iron, So one man sharpens another.",
+      "id": "proverbs-27-17"
+    },
+    {
+      "topic": "Fruit of the Flesh",
+      "ref": "Galatians 5:19-21",
+      "text": "Now the deeds of the flesh are evident, which are: immorality, impurity, sensuality, idolatry, sorcery, enmities, strife, jealousy, outbursts of anger, disputes, dissensions, factions, envying, drunkenness, carousing, and things like these, of which I forewarn you, just as I have forewarned you, that those who practice such things will not inherit the kingdom of God.",
+      "id": "galatians-5-19-21"
+    },
+    {
+      "topic": "Fruit of the Spirit",
+      "ref": "Galatians 5:16",
+      "text": "But I say, walk by the Spirit, and you will not carry out the desire of the flesh.",
+      "id": "galatians-5-16"
+    },
+    {
+      "topic": "Fruit of the Spirit",
+      "ref": "Galatians 5:22-23",
+      "text": "22 But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, 23 gentleness, self- control; against such things there is no law.",
+      "id": "galatians-5-22-23"
+    },
+    {
+      "topic": "Gifts",
+      "ref": "1 Peter 4:10",
+      "text": "As each one has received a special gift, employ it in serving one another as good stewards of the manifold grace of God.",
+      "id": "1-peter-4-10"
+    },
+    {
+      "topic": "Giving",
+      "ref": "Proverbs 11:25",
+      "text": "The generous man will be prosperous, And he who waters will himself be watered.",
+      "id": "proverbs-11-25"
+    },
+    {
+      "topic": "Giving",
+      "ref": "Luke 12:33-34",
+      "text": "33 Sell your possessions and give to charity; make yourselves money belts which do not wear out, an unfailing treasure in heaven, where no thief comes near nor moth destroys. 34 For where your treasure is, there your heart will be also.",
+      "id": "luke-12-33-34"
+    },
+    {
+      "topic": "Giving",
+      "ref": "2 Corinthians 9:7",
+      "text": "Each one must do just as he has purposed in his heart, not grudgingly or under compulsion, for God loves a cheerful giver.",
+      "id": "2-corinthians-9-7"
+    },
+    {
+      "topic": "Giving",
+      "ref": "1 John 3:17",
+      "text": "But whoever has the worlds goods, and sees his brother in need and closes his heart against him, how does the love of God abide in him?",
+      "id": "1-john-3-17"
+    },
+    {
+      "topic": "God Must Do It",
+      "ref": "2 Chronicles 20:17",
+      "text": "You will not have to fight this battle. Take up your positions; stand firm and see the deliverance the LORD will give you, Judah and Jerusalem. Do not be afraid; do not be discouraged. Go out to face them tomorrow, and the LORD will be with you.",
+      "id": "2-chronicles-20-17"
+    },
+    {
+      "topic": "Jesus Understands",
+      "ref": "Hebrews 2:18",
+      "text": "For in that He suffered, having Himself been tempted and put to the test, He is able to run to the cry of those who are being tempted and put to the test and bring them aid.",
+      "id": "hebrews-2-18"
+    },
+    {
+      "topic": "Obedience",
+      "ref": "1 John 2:3",
+      "text": "And in this we know experientially that we have come to know Him experientially and are in that state at present, if we are continually having a solicitous, watchful care in safeguarding His precepts by obeying them.",
+      "id": "1-john-2-3"
+    },
+    {
+      "topic": "Sovereignty of God",
+      "ref": "Psalm 33:10",
+      "text": "The LORD nullifies the counsel of the nations; He frustrates the plans of the peoples.",
+      "id": "psalm-33-10"
+    }
+  ]
+}
